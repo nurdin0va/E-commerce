@@ -1,0 +1,29 @@
+.container{
+    padding: 20px 0;
+    .mainContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .right{
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+   .left{
+    display: flex;
+    gap: 20px;
+      @media(max-width:475px){
+        display: none;
+
+    }
+   }
+   .menu{
+    display: none;
+    @media(max-width:475px){
+        display: block;
+
+    }
+  
+}
+}
+}

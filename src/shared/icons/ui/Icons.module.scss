@@ -1,0 +1,22 @@
+
+    .icon{
+    position: relative;
+   .circle{
+    width: 13px;
+    height: 13px;
+    background: #FFA542;
+    position: absolute;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    top: -3px;
+    right: -3px;
+   } 
+   button{
+    background: none;
+    border: none;
+    color: #838383;
+   }
+}

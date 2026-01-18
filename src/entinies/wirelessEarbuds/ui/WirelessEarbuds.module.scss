@@ -1,0 +1,31 @@
+.mainContainer {
+  margin: 50px 0;
+
+  .cards {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+
+    @media (max-width: 1024px) {  
+      flex-wrap: nowrap;      
+      overflow-x: auto;        
+      -webkit-overflow-scrolling: touch; 
+      gap: 15px;
+
+      &::-webkit-scrollbar {
+        height: 6px;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background-color: rgba(0, 0, 0, 0.2);
+        border-radius: 3px;
+      }
+
+      &::-webkit-scrollbar-track {
+        background-color: transparent;
+      }
+    }
+  }
+}

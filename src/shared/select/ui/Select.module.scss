@@ -1,0 +1,17 @@
+.select{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    select{
+        border: none;
+        outline: none;
+        background: #EAEAEA;
+
+    }
+    .icon{
+             @media(max-width:475px){
+        display: none;
+
+    }
+    }
+}

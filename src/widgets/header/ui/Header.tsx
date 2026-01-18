@@ -1,0 +1,38 @@
+"use client";
+
+import { IoIosHeartEmpty } from "react-icons/io";
+import { BsCart3 } from "react-icons/bs";
+import { LuUser } from "react-icons/lu";
+import scss from "./Header.module.scss";
+import { IconItem } from "@/shared/icons/ui/Icons";
+import { RiMenuFill } from "react-icons/ri";
+import Link from "next/link";
+import Select from "@/shared/select/ui/Select";
+
+export default function Header() {
+  return (
+    <header className={scss.container}>
+      <div className="container">
+        <div className={scss.mainContainer}>
+          <div className={scss.right}>
+            <Link href="/"><h1>QPICK</h1></Link>
+            <Select />
+          </div>
+
+          <div className={scss.left}>
+            <IconItem icon={<LuUser />} />
+           <Link href="/favorite">
+            <IconItem icon={<IoIosHeartEmpty />} count={1} /></Link>
+            <Link href="/basket">
+              {" "}
+              <IconItem icon={<BsCart3 />} count={2} />
+            </Link>
+          </div>
+          <div className={scss.menu}>
+            <IconItem icon={<RiMenuFill />} />
+          </div>
+        </div>
+      </div>
+    </header>
+  );
+}
