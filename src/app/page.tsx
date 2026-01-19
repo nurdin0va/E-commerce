@@ -1,6 +1,4 @@
-import EarbudsCards from "@/widgets/earbudsCards/ui/earbudsCards";
-import Footer from "@/widgets/footer/ui/Footer";
-import Header from "@/widgets/header/ui/Header";
+import EarbudsCards from "@/widgets/earbudsCards/ui/earbudsCards"; 
 import Hero from "@/entinies/hero/ui/Hero";
 import SelctionCard from "@/widgets/selctionCard/ui/SelctionCard";
 import WirelessEarbuds from "@/entinies/wirelessEarbuds/ui/WirelessEarbuds";

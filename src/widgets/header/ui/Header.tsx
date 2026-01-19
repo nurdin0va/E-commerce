@@ -20,7 +20,7 @@ export default function Header() {
           </div>
 
           <div className={scss.left}>
-            <IconItem icon={<LuUser />} />
+            <Link href="/"><IconItem icon={<LuUser />} /></Link>
            <Link href="/favorite">
             <IconItem icon={<IoIosHeartEmpty />} count={1} /></Link>
             <Link href="/basket">

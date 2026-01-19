@@ -1,4 +1,3 @@
-import Button from "@/shared/button/ui/Button";
 import scss from "./BasketPage.module.scss";
 
 export default function BasketPage() {
@@ -7,7 +6,7 @@ export default function BasketPage() {
       <div className="container">
         <div className={scss.mainContainer}>
            <div className={scss.emtycard}>
-
+          
            </div>
         </div>
       </div>

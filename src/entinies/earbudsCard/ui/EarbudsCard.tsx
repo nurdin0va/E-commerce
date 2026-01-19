@@ -10,7 +10,7 @@ interface IEarbudsCard {
   salePrice: number;
   rating: number;
   sale: number;
-  title:string;
+  // title:string;
 }
 export function EarbudsCard({
   img,
