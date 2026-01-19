@@ -8,8 +8,11 @@ import { IconItem } from "@/shared/icons/ui/Icons";
 import { RiMenuFill } from "react-icons/ri";
 import Link from "next/link";
 import Select from "@/shared/select/ui/Select";
+import { useMenuModel } from "@/features/menu/model/useMenuModel";
+import { ModileMenu} from './../../../features/menu/ui/modileMenu';
 
 export default function Header() {
+  const {toggelMenu,isModelOpen,closeMenu} = useMenuModel()
   return (
     <header className={scss.container}>
       <div className="container">
@@ -28,10 +31,11 @@ export default function Header() {
               <IconItem icon={<BsCart3 />} count={2} />
             </Link>
           </div>
-          <div className={scss.menu}>
+          <div className={scss.menu} onClick={toggelMenu}>
             <IconItem icon={<RiMenuFill />} />
           </div>
         </div>
+         <ModileMenu isOpen={isModelOpen} onClose={closeMenu} />
       </div>
     </header>
   );
