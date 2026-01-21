@@ -2,17 +2,17 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', sans-serif;
+  font-family: "Segoe UI", sans-serif;
   text-decoration: none;
 }
 
 body {
-  background: #EAEAEA;
+  background: #eaeaea;
 }
 
 button {
   cursor: pointer;
-  font-size: clamp(1.563rem, 1.305rem + 1.18vw, 2.188rem);
+  font-size: clamp(0.688rem, 0.551rem + 0.68vw, 1.063rem);
   outline: none;
   border: none;
 }
@@ -20,8 +20,11 @@ button {
 h1 {
   font-size: clamp(1.5rem, 1.297rem + 0.93vw, 2.188rem);
 }
-
-h3, h4 {
+h2 {
+  font-size: clamp(1.813rem, 1.787rem + 0.12vw, 1.875rem);
+}
+h3,
+h4 {
   font-size: clamp(0.688rem, 0.597rem + 0.45vw, 0.938rem);
 }
 
@@ -44,10 +47,25 @@ i {
   margin: 0 auto;
   padding: 0 60px;
 
-  @media (max-width: 1534px) { max-width: 1200px; }
-  @media (max-width: 1200px) { max-width: 1024px; }
-  @media (max-width: 1024px) { max-width: 768px; padding: 0 40px; }
-  @media (max-width: 768px) { max-width: 640px; padding: 0 20px; }
-  @media (max-width: 640px) { max-width: 475px; padding: 0 10px; }
-  @media (max-width: 475px) { max-width: 350px; }
+  @media (max-width: 1534px) {
+    max-width: 1200px;
+  }
+  @media (max-width: 1200px) {
+    max-width: 1024px;
+  }
+  @media (max-width: 1024px) {
+    max-width: 768px;
+    padding: 0 40px;
+  }
+  @media (max-width: 768px) {
+    max-width: 640px;
+    padding: 0 20px;
+  }
+  @media (max-width: 640px) {
+    max-width: 475px;
+    padding: 0 10px;
+  }
+  @media (max-width: 475px) {
+    max-width: 350px;
+  }
 }

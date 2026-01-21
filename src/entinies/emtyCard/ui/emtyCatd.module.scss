@@ -1,0 +1,14 @@
+
+    .emtycard{
+        text-align: center;
+        p{
+            margin: 0 0 15px 0;
+        }
+    img{
+        width: 50%;
+        @media (max-width:600px) {
+            width: 90%;
+            
+        }
+    }
+    }
